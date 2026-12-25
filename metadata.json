@@ -1,0 +1,6 @@
+{
+  "name": "Silent Live Timer",
+  "description": "Android Material 3 時計ダイヤルと Live Updates を備えた完全無音・複数同時対応のサイレントタイマーアプリ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
